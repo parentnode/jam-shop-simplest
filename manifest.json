@@ -274,17 +274,17 @@
 		{
 			"type": "data-install",
 			"src": "config/db/data/system_currencies.sql",
-			"digest": "sha256:5ddfe764ccd1f64b352c30781abd3fcc189fd03b57d65fd1bd889aebe4ee0b8e"
+			"digest": "sha256:4bdfb4b1860bcfff9ea447ca72b7f1654bff79268dab2052171b2ab3de53758d"
 		},
 		{
 			"type": "data-install",
 			"src": "config/db/data/system_countries.sql",
-			"digest": "sha256:fe4da343d89b1663fa8a68c33ae59d45be9834ba39d9f7253c06f1bef7bc2822"
+			"digest": "sha256:9c8a87095de99350631dfb17d39b128c1edbceab75b87be9488d7a46ac31a21a"
 		},
 		{
 			"type": "data-install",
 			"src": "config/db/data/system_vatrates.sql",
-			"digest": "sha256:8c91710e7f04a8dda0a5f29ac32d0dea4391c0f8eb8ab2218d48bb3df8250bcb"
+			"digest": "sha256:f934600d4c6e31775e779bf10197d0329d7ba49d03af61427c89ed69e3c4889c"
 		},
 		{
 			"type": "data-uninstall-all",
