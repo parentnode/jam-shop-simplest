@@ -1,4 +1,4 @@
-INSERT INTO `system_countries` (`id`, `name`, `phone_countrycode`, `phone_format`, `language`, `currency`)
+INSERT INTO `SITE_DB` (`id`, `name`, `phone_countrycode`, `phone_format`, `language`, `currency`)
 VALUES
 	('AD','Andorra','','','EN','EUR'),
 	('AE','United Arab Emirates','','','EN','USD'),

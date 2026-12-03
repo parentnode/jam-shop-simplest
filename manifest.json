@@ -5,7 +5,7 @@
 			"type": "class",
 			"src": "classes/shop/shop.class.php",
 			"dest": "classes/shop/shop.class.php",
-			"digest": "sha256:5bde9cedfecfb447d83962679882f0fbefe36faf14608a7e7b045d0af355b33e"
+			"digest": "sha256:dc00bb42c9f22d1d0a1dbe9b64a4b31c926ca71c4181532076306f696b72af67"
 		},
 		{
 			"type": "class",
@@ -17,7 +17,7 @@
 			"type": "class",
 			"src": "classes/shop/supershop.class.php",
 			"dest": "classes/shop/supershop.class.php",
-			"digest": "sha256:ad09e39e293f8a52cad6edf6e7623ee94e69b4a73eaba38ab8a0c0557d3a42c2"
+			"digest": "sha256:e339314c5a1db80351e4289b95716ccfb885d2dcbf1d4eef3837f9e55b7837be"
 		},
 		{
 			"type": "class",
@@ -270,6 +270,21 @@
 			"type": "data-model",
 			"src": "config/db/shop_payments.sql",
 			"digest": "sha256:0df3c6aced41083ff4db7a2f82cdddcf7c79dbec47f2ba5e328e08d0ee23681c"
+		},
+		{
+			"type": "data-install",
+			"src": "config/db/data/system_countries.sql",
+			"digest": "sha256:fe4da343d89b1663fa8a68c33ae59d45be9834ba39d9f7253c06f1bef7bc2822"
+		},
+		{
+			"type": "data-install",
+			"src": "config/db/data/system_currencies.sql",
+			"digest": "sha256:5ddfe764ccd1f64b352c30781abd3fcc189fd03b57d65fd1bd889aebe4ee0b8e"
+		},
+		{
+			"type": "data-install",
+			"src": "config/db/data/system_vatrates.sql",
+			"digest": "sha256:8c91710e7f04a8dda0a5f29ac32d0dea4391c0f8eb8ab2218d48bb3df8250bcb"
 		},
 		{
 			"type": "data-uninstall-all",
