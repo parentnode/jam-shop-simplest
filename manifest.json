@@ -273,13 +273,13 @@
 		},
 		{
 			"type": "data-install",
-			"src": "config/db/data/system_countries.sql",
-			"digest": "sha256:fe4da343d89b1663fa8a68c33ae59d45be9834ba39d9f7253c06f1bef7bc2822"
+			"src": "config/db/data/system_currencies.sql",
+			"digest": "sha256:5ddfe764ccd1f64b352c30781abd3fcc189fd03b57d65fd1bd889aebe4ee0b8e"
 		},
 		{
 			"type": "data-install",
-			"src": "config/db/data/system_currencies.sql",
-			"digest": "sha256:5ddfe764ccd1f64b352c30781abd3fcc189fd03b57d65fd1bd889aebe4ee0b8e"
+			"src": "config/db/data/system_countries.sql",
+			"digest": "sha256:fe4da343d89b1663fa8a68c33ae59d45be9834ba39d9f7253c06f1bef7bc2822"
 		},
 		{
 			"type": "data-install",
