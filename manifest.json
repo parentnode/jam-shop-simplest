@@ -279,7 +279,7 @@
 		{
 			"type": "data-install",
 			"src": "config/db/data/system_countries.sql",
-			"digest": "sha256:9c8a87095de99350631dfb17d39b128c1edbceab75b87be9488d7a46ac31a21a"
+			"digest": "sha256:0d38288d6f383744349e3ad521158e2ba466baa06b3eda6ef532630f17660976"
 		},
 		{
 			"type": "data-install",
